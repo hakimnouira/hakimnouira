@@ -15,6 +15,8 @@
 
 </div>
 
+> 🟢 Open to junior AI / software engineering roles — Tunisia (hybrid/on-site) or fully remote. Available immediately.
+
 ---
 
 ### 🚀 Technical Stack
@@ -22,7 +24,7 @@
 ```
 AI & Machine Learning    │ Python, PyTorch, Scikit-Learn, CatBoost, MLflow, LangChain, RAG
 Backend & APIs          │ FastAPI, Flask, REST APIs, Pydantic, SQLAlchemy, JWT/RBAC
-DevOps & Cloud          │ Docker, Docker Compose, Jenkins CI/CD, GitHub Actions, Linux
+DevOps & Cloud          │ Docker, Docker Compose, Kubernetes, AWS, Jenkins CI/CD, GitHub Actions, Linux
 Frontend & Mobile       │ TypeScript, Angular, React, JavaScript, HTML5/CSS3
 Databases & Storage     │ PostgreSQL, MySQL, SQLite, Redis
 Testing & Quality       │ Pytest, CI Automation, Automated Health Monitors
@@ -31,6 +33,12 @@ Testing & Quality       │ Pytest, CI Automation, Automated Health Monitors
 ---
 
 ### 🛠️ Featured Engineering Projects
+
+#### 💬 ChatRAG — Production RAG Assistant (ELITECOM, graduation project)
+> **Enterprise RAG assistant deployed for company staff**
+> - Designed and deployed a retrieval-augmented assistant used by ELITECOM personnel, built during my ESPRIT graduation project (PFE).
+> - Document ingestion, chunking and vector retrieval with LangChain; FastAPI backend, containerised with Docker.
+> - **Tech Stack**: Python, FastAPI, LangChain, RAG, Docker.
 
 #### 🤖 [Code Conductor](https://github.com/hakimnouira/code-conductor)
 > **Autonomous Multi-Agent Orchestration & Architectural Safety Engine**
@@ -42,7 +50,7 @@ Testing & Quality       │ Pytest, CI Automation, Automated Health Monitors
 > **End-to-End Machine Learning CI/CD & Experiment Tracking System**
 - Implemented an automated ML pipeline training CatBoost models with end-to-end MLflow experiment logging, parameter tracking, and artifact persistence.
 - Containerized model inference and pipeline stages using Docker, Docker Compose, and Make automation for automated CI/CD execution via Jenkins.
-- **Tech Stack**: Python, CatBoost, MLflow, Docker, Docker Compose, Jenkins, Makefile.
+- **Tech Stack**: Python, CatBoost, MLflow, Docker, Docker Compose, Kubernetes, AWS, Jenkins, Makefile.
 
 #### 📰 [News PI Platform](https://github.com/hakimnouira/news_pi_backend)
 > **Full-Stack Intelligent News Platform (Backend & Frontend)**
